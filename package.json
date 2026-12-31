@@ -1,0 +1,1 @@
+{"engines":{"node":">=20"},"name":"composio-bench-model-endpoint","private":true,"scripts":{"bench":"node src/bench-cli.mjs","start":"node src/server.mjs","test":"node --test"},"type":"module","version":"0.1.0"}
